@@ -1,12 +1,12 @@
 {
   "title": "Gli europei investono abbastanza in ricerca e sviluppo?",
-  "subtitle": "Nel 2024, la spesa in ricerca e sviluppo dell'UE ha rappresentato il 2,24% del PIL, pari a 403 miliardi di euro. Questo dato è inferiore all'obiettivo del 3% fissato dall'UE nel corso degli ultimi anni, volto a stimolare l'innovazione e la competitività. A livello globale, l'UE è in ritardo rispetto a paesi leader come Stati Uniti e Corea del Sud, principalmente a causa dei minori investimenti da parte del settore privato.",
+  "subtitle": "Nel 2025, la spesa in ricerca e sviluppo (R&S) dell'UE ha rappresentato il 2,23% del PIL, pari a 422 miliardi di euro. Nonostante un aumento della spesa assoluta rispetto ai 408 miliardi di euro del 2024, l'intensità della R&S è leggermente diminuita e rimane al di sotto dell'obiettivo di lunga data dell'UE del 3%. A livello globale, l'UE continua a essere in ritardo rispetto a leader come gli Stati Uniti e la Corea del Sud, principalmente a causa dei minori investimenti in R&S nel settore privato.",
   "textNoteDescription": "Nota",
-  "textNote": "Eurostat è l'ufficio statistico dell'Unione europea, responsabile della pubblicazione di statistiche e indicatori di alta qualità a livello europeo che consentono confronti tra paesi e regioni.",
+  "textNote": "La spesa interna lorda per ricerca e sviluppo (GERD) comprende la spesa in R&S di imprese, enti governativi, istituti di istruzione superiore e settore privato non profit. La spesa è espressa in percentuale del PIL di ciascun paese per consentire confronti tra economie di diverse dimensioni. I dati relativi al 2025 sono preliminari e soggetti a revisione.",
   "textSourceDescription": "Fonte",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accedere ai dati",
   "legend1": "Nessun dato disponibile",
-  "customUnitLabel": "del PIL",
-  "tooltipExtraInfoLabel": "clicca qui"
+  "tooltipExtraInfoLabel": "clicca qui",
+  "customUnitLabel": "del PIL"
 }

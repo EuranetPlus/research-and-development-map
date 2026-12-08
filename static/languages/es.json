@@ -1,12 +1,12 @@
 {
   "title": "¿Están invirtiendo los europeos lo suficiente en investigación y desarrollo?",
-  "subtitle": "En 2024, el gasto en I+D de la UE representó el 2,24 % del PIB, equivalente a 403.000 millones de euros. Esta cifra se queda corta respecto al objetivo del 3 % que la UE se ha fijado desde hace tiempo para impulsar la innovación y la competitividad. A nivel mundial, la UE se sitúa por detrás de líderes como Estados Unidos y Corea del Sur, principalmente debido a la menor inversión del sector privado.",
+  "subtitle": "En 2025, el gasto en I+D de la UE representó el 2,23 % del PIB, equivalente a 422.000 millones de euros. A pesar del aumento del gasto absoluto con respecto a los 408.000 millones de euros de 2024, la intensidad de la I+D disminuyó ligeramente y se mantiene por debajo del objetivo del 3 % fijado por la UE. A nivel mundial, la UE sigue rezagada con respecto a líderes como Estados Unidos y Corea del Sur, lo que refleja en gran medida la menor inversión en I+D del sector empresarial.",
   "textNoteDescription": "Nota",
-  "textNote": "Eurostat es la oficina estadística de la Unión Europea, responsable de publicar estadísticas e indicadores de alta calidad a nivel europeo que permiten realizar comparaciones entre países y regiones.",
+  "textNote": "El gasto interno bruto en investigación y desarrollo (GERD) incluye el gasto en I+D de los sectores empresarial, gubernamental, de educación superior y privado sin fines de lucro. El gasto se expresa como un porcentaje del PIB de cada país para facilitar la comparación entre economías de distintos tamaños. Las cifras de 2025 son preliminares y están sujetas a revisión.",
   "textSourceDescription": "Fuente",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Acceder a los datos",
   "legend1": "No hay datos disponibles",
-  "customUnitLabel": "del PIB",
-  "tooltipExtraInfoLabel": "haga clic aquí"
+  "tooltipExtraInfoLabel": "haga clic aquí",
+  "customUnitLabel": "del PIB"
 }

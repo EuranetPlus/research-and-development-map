@@ -1,12 +1,12 @@
 {
   "title": "Eleget fektetnek-e be az európaiak a kutatásba és fejlesztésbe?",
-  "subtitle": "2024-ben az EU K+F kiadásai a GDP 2,24%-át tették ki – ami 403 milliárd eurónak felel meg. Ez elmarad az EU régóta kitűzött 3%-os céljától, amelynek célja az innováció és a versenyképesség fellendítése. Globálisan az EU lemarad az olyan vezető országok mögött, mint az Egyesült Államok és Dél-Korea, elsősorban a magánszektor alacsonyabb beruházásai miatt.",
+  "subtitle": "2025-ben az EU K+F kiadásai a GDP 2,23%-át tették ki, ami 422 milliárd eurónak felel meg. Annak ellenére, hogy az abszolút kiadások 408 milliárd euróról 2024-hez képest emelkedtek, a K+F intenzitása kissé csökkent, és továbbra is az EU régóta kitűzött 3%-os célkitűzése alatt marad. Globális szinten az EU továbbra is lemarad az olyan vezető országok mögött, mint az Egyesült Államok és Dél-Korea, ami nagyrészt az üzleti szektor alacsonyabb K+F beruházásait tükrözi.",
   "textNoteDescription": "Jegyzet",
-  "textNote": "Az Eurostat az Európai Unió statisztikai hivatala, amely felelős az országok és régiók közötti összehasonlítást lehetővé tevő, kiváló minőségű, európai szintű statisztikák és mutatók közzétételéért.",
+  "textNote": "A bruttó hazai kutatás-fejlesztési kiadások (GERD) magukban foglalják az üzleti vállalkozások, a kormányzat, a felsőoktatás és a magán nonprofit szektor K+F kiadásait. A kiadásokat az egyes országok GDP-jének százalékában fejezik ki, hogy lehetővé tegyék a különböző méretű gazdaságok összehasonlítását. A 2025-ös adatok előzetesek és felülvizsgálat alatt állnak.",
   "textSourceDescription": "Forrás",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Hozzáférés az adatokhoz",
   "legend1": "Nincsenek elérhető adatok",
-  "customUnitLabel": "a GDP-ből",
-  "tooltipExtraInfoLabel": "Kattintson ide"
+  "tooltipExtraInfoLabel": "Kattintson ide",
+  "customUnitLabel": "a GDP-ből"
 }

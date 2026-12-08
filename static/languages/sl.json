@@ -1,12 +1,12 @@
 {
   "title": "Ali Evropejci dovolj vlagajo v raziskave in razvoj?",
-  "subtitle": "Leta 2024 so izdatki EU za raziskave in razvoj predstavljali 2,24 % BDP, kar ustreza 403 milijardam evrov. To je manj od dolgoletnega cilja EU v višini 3 %, ki je namenjen spodbujanju inovacij in konkurenčnosti. Na svetovni ravni EU zaostaja za vodilnimi državami, kot sta ZDA in Južna Koreja, predvsem zaradi manjših naložb zasebnega sektorja.",
+  "subtitle": "Leta 2025 so izdatki EU za raziskave in razvoj predstavljali 2,23 % BDP, kar ustreza 422 milijardam EUR. Kljub povečanju absolutne porabe s 408 milijard EUR v letu 2024 se je intenzivnost raziskav in razvoja nekoliko zmanjšala in ostaja pod dolgoročnim ciljem EU, ki znaša 3 %. Na svetovni ravni EU še naprej zaostaja za vodilnimi državami, kot sta ZDA in Južna Koreja, kar v veliki meri odraža nižje naložbe v raziskave in razvoj v poslovnem sektorju.",
   "textNoteDescription": "Opomba",
-  "textNote": "Eurostat je statistični urad Evropske unije, odgovoren za objavljanje visokokakovostnih statističnih podatkov in kazalnikov za celotno Evropo, ki omogočajo primerjave med državami in regijami.",
+  "textNote": "Bruto domači izdatki za raziskave in razvoj (GERD) vključujejo izdatke za raziskave in razvoj v poslovnem, vladnem, visokošolskem in zasebnem neprofitnem sektorju. Izdatki so izraženi kot odstotek BDP posamezne države, da se omogoči primerjava med gospodarstvi različnih velikosti. Podatki za leto 2025 so predhodni in se lahko spremenijo.",
   "textSourceDescription": "Vir",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Dostop do podatkov",
   "legend1": "Ni na voljo podatkov",
-  "customUnitLabel": "BDP",
-  "tooltipExtraInfoLabel": "Kliknite tukaj"
+  "tooltipExtraInfoLabel": "Kliknite tukaj",
+  "customUnitLabel": "BDP"
 }

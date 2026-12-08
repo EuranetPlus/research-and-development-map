@@ -1,12 +1,12 @@
 {
   "title": "Vai eiropieši pietiekami iegulda pētniecībā un attīstībā?",
-  "subtitle": "2024. gadā ES pētniecības un attīstības izdevumi veidoja 2,24 % no IKP, kas atbilst 403 miljardiem eiro. Tas ir mazāk nekā ES ilgstoši noteiktais 3 % mērķis, kura mērķis ir veicināt inovācijas un konkurētspēju. Globālā mērogā ES atpaliek no tādiem līderiem kā ASV un Dienvidkoreja, galvenokārt mazāku privātā sektora investīciju dēļ.",
+  "subtitle": "2025. gadā ES pētniecības un attīstības izdevumi veidoja 2,23 % no IKP, kas atbilst 422 miljardiem eiro. Neskatoties uz absolūto izdevumu pieaugumu no 408 miljardiem eiro 2024. gadā, pētniecības un attīstības intensitāte nedaudz samazinājās un joprojām ir zem ES ilgtermiņa mērķa – 3 %. Globālā mērogā ES joprojām atpaliek no tādiem līderiem kā ASV un Dienvidkoreja, lielā mērā atspoguļojot mazākus ieguldījumus pētniecībā un attīstībā uzņēmējdarbības sektorā.",
   "textNoteDescription": "Piezīme",
-  "textNote": "Eurostat ir Eiropas Savienības statistikas birojs, kas ir atbildīgs par augstas kvalitātes Eiropas mēroga statistikas un rādītāju publicēšanu, kas ļauj veikt salīdzinājumus starp valstīm un reģioniem.",
+  "textNote": "Kopējie iekšzemes izdevumi pētniecībai un attīstībai (GERD) ietver pētniecības un attīstības izdevumus uzņēmumu, valdības, augstākās izglītības un privātajā bezpeļņas sektorā. Izdevumi ir izteikti procentos no katras valsts IKP, lai varētu salīdzināt dažāda lieluma ekonomikas. 2025. gada dati ir provizoriski un var tikt pārskatīti.",
   "textSourceDescription": "Avots",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Piekļūstiet datiem",
   "legend1": "Dati nav pieejami",
-  "customUnitLabel": "no IKP",
-  "tooltipExtraInfoLabel": "Noklikšķiniet šeit"
+  "tooltipExtraInfoLabel": "Noklikšķiniet šeit",
+  "customUnitLabel": "no IKP"
 }

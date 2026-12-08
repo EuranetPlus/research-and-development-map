@@ -1,12 +1,12 @@
 {
   "title": "Investerar européerna tillräckligt i forskning och utveckling?",
-  "subtitle": "År 2024 uppgick EU:s FoU-utgifter till 2,24 % av BNP – motsvarande 403 miljarder euro. Detta är mindre än EU:s långvariga mål på 3 %, som är avsett att öka innovation och konkurrenskraft. Globalt sett ligger EU efter ledare som USA och Sydkorea, främst på grund av lägre investeringar från den privata sektorn.",
+  "subtitle": "År 2025 stod EU:s FoU-utgifter för 2,23 % av BNP, vilket motsvarar 422 miljarder euro. Trots en ökning av de absoluta utgifterna från 408 miljarder euro år 2024 minskade FoU-intensiteten något och ligger fortfarande under EU:s långvariga mål på 3 %. Globalt sett fortsätter EU att halka efter ledare som USA och Sydkorea, vilket till stor del återspeglar lägre FoU-investeringar i näringslivet.",
   "textNoteDescription": "Notera",
-  "textNote": "Eurostat är Europeiska unionens statistikkontor och ansvarar för att publicera högkvalitativ statistik och indikatorer för hela Europa som möjliggör jämförelser mellan länder och regioner.",
+  "textNote": "Bruttonationalutgifter för forskning och utveckling (GERD) inkluderar FoU-utgifter inom företag, offentlig sektor, högre utbildning och privata ideella sektorer. Utgifterna uttrycks som en procentandel av varje lands BNP för att möjliggöra jämförelser mellan ekonomier av olika storlek. Siffrorna för 2025 är preliminära och kan komma att revideras.",
   "textSourceDescription": "Källa",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Åtkomst till data",
   "legend1": "Inga data tillgängliga",
-  "customUnitLabel": "av BNP",
-  "tooltipExtraInfoLabel": "Klicka här"
+  "tooltipExtraInfoLabel": "Klicka här",
+  "customUnitLabel": "av BNP"
 }

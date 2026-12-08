@@ -1,12 +1,12 @@
 {
   "title": "Are Europeans investing enough in research and development?",
-  "subtitle": "In 2024, EU R&D expenditure accounted for 2.24% of GDP — equivalent to 403 billion euros. This falls short of the EU’s long-standing target of 3%, which is intended to boost innovation and competitiveness. Globally, the EU lags behind leaders such as the US and South Korea, primarily due to lower investment from the private sector.",
+  "subtitle": "In 2025, EU R&D expenditure accounted for 2.23% of GDP, equivalent to €422 billion. Despite an increase in absolute spending from €408 billion in 2024, R&D intensity declined slightly and remains below the EU’s long-standing target of 3%. Globally, the EU continues to lag behind leaders such as the US and South Korea, largely reflecting lower R&D investment in the business sector.",
   "textNoteDescription": "Note",
-  "textNote": "Eurostat is the statistical office of the European Union, responsible for publishing high-quality Europe-wide statistics and indicators that enable comparisons between countries and regions.",
+  "textNote": "Gross domestic expenditure on research and development (GERD) includes R&D spending across the business enterprise, government, higher education and private non-profit sectors. Expenditure is expressed as a percentage of each country's GDP to enable comparisons between economies of different sizes. The 2025 figures are preliminary and subject to revision.",
   "textSourceDescription": "Source",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Access the data",
   "legend1": "No data available",
-  "customUnitLabel": "of GDP",
-  "tooltipExtraInfoLabel": "Click here"
+  "tooltipExtraInfoLabel": "Click here",
+  "customUnitLabel": "of GDP"
 }

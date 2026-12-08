@@ -1,12 +1,12 @@
 {
   "title": "Investesc europenii suficient în cercetare și dezvoltare?",
-  "subtitle": "În 2024, cheltuielile UE pentru cercetare și dezvoltare au reprezentat 2,24% din PIB, echivalentul a 403 miliarde de euro. Această cifră este sub obiectivul de 3% al UE, stabilit de mult timp, care vizează stimularea inovației și a competitivității. La nivel global, UE este în urma unor lideri precum SUA și Coreea de Sud, în principal din cauza investițiilor mai mici din sectorul privat.",
+  "subtitle": "În 2025, cheltuielile UE pentru cercetare și dezvoltare au reprezentat 2,23% din PIB, echivalentul a 422 de miliarde de euro. În ciuda unei creșteri a cheltuielilor absolute de la 408 miliarde de euro în 2024, intensitatea cercetării și dezvoltării a scăzut ușor și rămâne sub obiectivul de lungă durată al UE de 3%. La nivel global, UE continuă să fie în urma unor lideri precum SUA și Coreea de Sud, reflectând în mare măsură investiții mai mici în cercetare și dezvoltare în sectorul de afaceri.",
   "textNoteDescription": "Nota",
-  "textNote": "Eurostat este oficiul statistic al Uniunii Europene, responsabil pentru publicarea de statistici și indicatori de înaltă calitate la nivel european, care permit comparații între țări și regiuni.",
+  "textNote": "Cheltuielile interne brute pentru cercetare și dezvoltare (GERD) includ cheltuielile pentru cercetare și dezvoltare în cadrul întreprinderilor comerciale, guvernului, învățământului superior și al sectoarelor private non-profit. Cheltuielile sunt exprimate ca procent din PIB-ul fiecărei țări pentru a permite comparații între economii de diferite dimensiuni. Cifrele din 2025 sunt preliminare și pot fi revizuite.",
   "textSourceDescription": "Sursă",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accesați datele",
   "legend1": "Nu sunt disponibile date",
-  "customUnitLabel": "din PIB",
-  "tooltipExtraInfoLabel": "Click aici"
+  "tooltipExtraInfoLabel": "Click aici",
+  "customUnitLabel": "din PIB"
 }

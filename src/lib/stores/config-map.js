@@ -1,14 +1,15 @@
 import { writable } from 'svelte/store';
+
 export const mapConfig = writable({
   "title": "Are Europeans investing enough in research and development?",
-  "subtitle": "In 2024, EU R&D expenditure accounted for 2.24% of GDP — equivalent to 403 billion euros. This falls short of the EU’s long-standing target of 3%, which is intended to boost innovation and competitiveness. Globally, the EU lags behind leaders such as the US and South Korea, primarily due to lower investment from the private sector.",
+  "subtitle": "In 2025, EU R&D expenditure accounted for 2.23% of GDP, equivalent to €422 billion. Despite an increase in absolute spending from €408 billion in 2024, R&D intensity declined slightly and remains below the EU’s long-standing target of 3%. Globally, the EU continues to lag behind leaders such as the US and South Korea, largely reflecting lower R&D investment in the business sector.",
   "colourSchemeClasses": 7,
-  "data": "country,id,value,extraInfo,text_content,link_text,link_url_target,audio_url_1,audio_url_2,audio_url_3,image_url_source,image_url_target,video_url\nAustria,AT,0.0326,FALSE,,,,,,,,,\nBelgium,BE,0.0336,FALSE,,,,,,,,,\nBulgaria,BG,0.0077,FALSE,,,,,,,,,\nCyprus,CY,0.0065,FALSE,,,,,,,,,\nCzechia,CZ,0.0182,FALSE,,,,,,,,,\nGermany,DE,0.0313,FALSE,,,,,,,,,\nDenmark,DK,0.0301,FALSE,,,,,,,,,\nEstonia,EE,0.0199,FALSE,,,,,,,,,\nGreece,EL,0.0154,FALSE,,,,,,,,,\nSpain,ES,0.015,FALSE,,,,,,,,,\nFinland,FI,0.0322,FALSE,,,,,,,,,\nFrance,FR,0.0218,FALSE,,,,,,,,,\nCroatia,HR,0.0135,FALSE,,,,,,,,,\nHungary,HU,0.0131,FALSE,,,,,,,,,\nIreland,IE,0.0138,FALSE,,,,,,,,,\nItaly,IT,0.0138,FALSE,,,,,,,,,\nLithuania,LT,0.0104,FALSE,,,,,,,,,\nLuxembourg,LU,0.0099,FALSE,,,,,,,,,\nLatvia,LV,0.0092,FALSE,,,,,,,,,\nMalta,MT,0.0051,FALSE,,,,,,,,,\nNetherlands,NL,0.0229,FALSE,,,,,,,,,\nPoland,PL,0.0141,FALSE,,,,,,,,,\nPortugal,PT,0.0172,FALSE,,,,,,,,,\nRomania,RO,0.0046,FALSE,,,,,,,,,\nSweden,SE,0.0357,FALSE,,,,,,,,,\nSlovenia,SI,0.0216,FALSE,,,,,,,,,\nSlovakia,SK,0.0098,FALSE,,,,,,,,,",
+  "data": "country,id,value,extraInfo,text_content,link_text,link_url_target,audio_url_1,audio_url_2,audio_url_3,image_url_source,image_url_target,video_url\nAustria,AT,0.0336,FALSE,,,,,,,,,\nBelgium,BE,0.0334,FALSE,,,,,,,,,\nBulgaria,BG,0.0074,FALSE,,,,,,,,,\nCyprus,CY,0.0058,FALSE,,,,,,,,,\nCzechia,CZ,0.0185,FALSE,,,,,,,,,\nGermany,DE,0.0307,FALSE,,,,,,,,,\nDenmark,DK,0.0312,FALSE,,,,,,,,,\nEstonia,EE,0.0208,FALSE,,,,,,,,,\nGreece,EL,0.0163,FALSE,,,,,,,,,\nSpain,ES,0.0150,FALSE,,,,,,,,,\nFinland,FI,0.0332,FALSE,,,,,,,,,\nFrance,FR,0.0219,FALSE,,,,,,,,,\nCroatia,HR,0.0137,FALSE,,,,,,,,,\nHungary,HU,0.0131,FALSE,,,,,,,,,\nIreland,IE,0.0118,FALSE,,,,,,,,,\nItaly,IT,0.0137,FALSE,,,,,,,,,\nLithuania,LT,0.0110,FALSE,,,,,,,,,\nLuxembourg,LU,0.0104,FALSE,,,,,,,,,\nLatvia,LV,0.0100,FALSE,,,,,,,,,\nMalta,MT,0.0046,FALSE,,,,,,,,,\nNetherlands,NL,0.0240,FALSE,,,,,,,,,\nPoland,PL,0.0150,FALSE,,,,,,,,,\nPortugal,PT,0.0181,FALSE,,,,,,,,,\nRomania,RO,0.0052,FALSE,,,,,,,,,\nSweden,SE,0.0352,FALSE,,,,,,,,,\nSlovenia,SI,0.0237,FALSE,,,,,,,,,\nSlovakia,SK,0.0105,FALSE,,,,,,,,,",
   "parsedData": [
     {
       "country": "Austria",
       "id": "AT",
-      "value": 0.0326,
+      "value": 0.0336,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -23,7 +24,7 @@ export const mapConfig = writable({
     {
       "country": "Belgium",
       "id": "BE",
-      "value": 0.0336,
+      "value": 0.0334,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -38,7 +39,7 @@ export const mapConfig = writable({
     {
       "country": "Bulgaria",
       "id": "BG",
-      "value": 0.0077,
+      "value": 0.0074,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -53,7 +54,7 @@ export const mapConfig = writable({
     {
       "country": "Cyprus",
       "id": "CY",
-      "value": 0.0065,
+      "value": 0.0058,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -68,7 +69,7 @@ export const mapConfig = writable({
     {
       "country": "Czechia",
       "id": "CZ",
-      "value": 0.0182,
+      "value": 0.0185,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -83,7 +84,7 @@ export const mapConfig = writable({
     {
       "country": "Germany",
       "id": "DE",
-      "value": 0.0313,
+      "value": 0.0307,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -98,7 +99,7 @@ export const mapConfig = writable({
     {
       "country": "Denmark",
       "id": "DK",
-      "value": 0.0301,
+      "value": 0.0312,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -113,7 +114,7 @@ export const mapConfig = writable({
     {
       "country": "Estonia",
       "id": "EE",
-      "value": 0.0199,
+      "value": 0.0208,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -128,7 +129,7 @@ export const mapConfig = writable({
     {
       "country": "Greece",
       "id": "EL",
-      "value": 0.0154,
+      "value": 0.0163,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -158,7 +159,7 @@ export const mapConfig = writable({
     {
       "country": "Finland",
       "id": "FI",
-      "value": 0.0322,
+      "value": 0.0332,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -173,7 +174,7 @@ export const mapConfig = writable({
     {
       "country": "France",
       "id": "FR",
-      "value": 0.0218,
+      "value": 0.0219,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -188,7 +189,7 @@ export const mapConfig = writable({
     {
       "country": "Croatia",
       "id": "HR",
-      "value": 0.0135,
+      "value": 0.0137,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -218,7 +219,7 @@ export const mapConfig = writable({
     {
       "country": "Ireland",
       "id": "IE",
-      "value": 0.0138,
+      "value": 0.0118,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -233,7 +234,7 @@ export const mapConfig = writable({
     {
       "country": "Italy",
       "id": "IT",
-      "value": 0.0138,
+      "value": 0.0137,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -248,7 +249,7 @@ export const mapConfig = writable({
     {
       "country": "Lithuania",
       "id": "LT",
-      "value": 0.0104,
+      "value": 0.011,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -263,7 +264,7 @@ export const mapConfig = writable({
     {
       "country": "Luxembourg",
       "id": "LU",
-      "value": 0.0099,
+      "value": 0.0104,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -278,7 +279,7 @@ export const mapConfig = writable({
     {
       "country": "Latvia",
       "id": "LV",
-      "value": 0.0092,
+      "value": 0.01,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -293,7 +294,7 @@ export const mapConfig = writable({
     {
       "country": "Malta",
       "id": "MT",
-      "value": 0.0051,
+      "value": 0.0046,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -308,7 +309,7 @@ export const mapConfig = writable({
     {
       "country": "Netherlands",
       "id": "NL",
-      "value": 0.0229,
+      "value": 0.024,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -323,7 +324,7 @@ export const mapConfig = writable({
     {
       "country": "Poland",
       "id": "PL",
-      "value": 0.0141,
+      "value": 0.015,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -338,7 +339,7 @@ export const mapConfig = writable({
     {
       "country": "Portugal",
       "id": "PT",
-      "value": 0.0172,
+      "value": 0.0181,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -353,7 +354,7 @@ export const mapConfig = writable({
     {
       "country": "Romania",
       "id": "RO",
-      "value": 0.0046,
+      "value": 0.0052,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -368,7 +369,7 @@ export const mapConfig = writable({
     {
       "country": "Sweden",
       "id": "SE",
-      "value": 0.0357,
+      "value": 0.0352,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -383,7 +384,7 @@ export const mapConfig = writable({
     {
       "country": "Slovenia",
       "id": "SI",
-      "value": 0.0216,
+      "value": 0.0237,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -398,7 +399,7 @@ export const mapConfig = writable({
     {
       "country": "Slovakia",
       "id": "SK",
-      "value": 0.0098,
+      "value": 0.0105,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -428,7 +429,7 @@ export const mapConfig = writable({
   "textSource": "Eurostat (2026)",
   "textNoteAvailable": true,
   "textNoteDescription": "Note",
-  "textNote": "Eurostat is the statistical office of the European Union, responsible for publishing high-quality Europe-wide statistics and indicators that enable comparisons between countries and regions.",
+  "textNote": "Gross domestic expenditure on research and development (GERD) includes R&D spending across the business enterprise, government, higher education and private non-profit sectors. Expenditure is expressed as a percentage of each country's GDP to enable comparisons between economies of different sizes. The 2025 figures are preliminary and subject to revision.",
   "textDataAccessAvailable": true,
   "linkDataAccessDescription": "Access the data",
   "linkDataAccess": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=R%26D_expenditure",
@@ -441,9 +442,9 @@ export const mapConfig = writable({
   "tooltipExtraInfoLabel": "Click here",
   "translate": {
     "title": "Are Europeans investing enough in research and development?",
-    "subtitle": "In 2024, EU R&D expenditure accounted for 2.24% of GDP — equivalent to 403 billion euros. This falls short of the EU’s long-standing target of 3%, which is intended to boost innovation and competitiveness. Globally, the EU lags behind leaders such as the US and South Korea, primarily due to lower investment from the private sector.",
+    "subtitle": "In 2025, EU R&D expenditure accounted for 2.23% of GDP, equivalent to €422 billion. Despite an increase in absolute spending from €408 billion in 2024, R&D intensity declined slightly and remains below the EU’s long-standing target of 3%. Globally, the EU continues to lag behind leaders such as the US and South Korea, largely reflecting lower R&D investment in the business sector.",
     "textNoteDescription": "Note",
-    "textNote": "Eurostat is the statistical office of the European Union, responsible for publishing high-quality Europe-wide statistics and indicators that enable comparisons between countries and regions.",
+    "textNote": "Gross domestic expenditure on research and development (GERD) includes R&D spending across the business enterprise, government, higher education and private non-profit sectors. Expenditure is expressed as a percentage of each country's GDP to enable comparisons between economies of different sizes. The 2025 figures are preliminary and subject to revision.",
     "textSourceDescription": "Source",
     "textSource": "Eurostat (2026)",
     "linkDataAccessDescription": "Access the data",

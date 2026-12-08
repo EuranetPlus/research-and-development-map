@@ -1,12 +1,12 @@
 {
   "title": "Les Européens investissent-ils suffisamment dans la recherche et le développement ?",
-  "subtitle": "En 2024, les dépenses de R&D de l'UE représentaient 2,24 % du PIB, soit 403 milliards d'euros. Ce chiffre est inférieur à l'objectif de 3 % fixé de longue date par l'UE, qui vise à stimuler l'innovation et la compétitivité. À l'échelle mondiale, l'UE accuse un retard par rapport à des pays comme les États-Unis et la Corée du Sud, principalement en raison d'investissements privés plus faibles.",
+  "subtitle": "En 2025, les dépenses de R&D de l'UE représentaient 2,23 % du PIB, soit 422 milliards d'euros. Malgré une augmentation en valeur absolue par rapport aux 408 milliards d'euros de 2024, l'intensité de la R&D a légèrement diminué et demeure inférieure à l'objectif de 3 % fixé de longue date par l'UE. À l'échelle mondiale, l'UE continue d'être à la traîne par rapport à des pays leaders comme les États-Unis et la Corée du Sud, ce qui s'explique principalement par un niveau d'investissement en R&D plus faible dans le secteur privé.",
   "textNoteDescription": "Note",
-  "textNote": "Eurostat est l'office statistique de l'Union européenne, chargé de publier des statistiques et des indicateurs de haute qualité à l'échelle européenne permettant des comparaisons entre pays et régions.",
+  "textNote": "Les dépenses intérieures brutes de recherche et développement (DIRD) comprennent les dépenses de R&D des entreprises, des administrations publiques, de l'enseignement supérieur et du secteur privé à but non lucratif. Ces dépenses sont exprimées en pourcentage du PIB de chaque pays afin de permettre des comparaisons entre économies de tailles différentes. Les chiffres de 2025 sont provisoires et susceptibles d'être révisés.",
   "textSourceDescription": "Source",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accéder aux données",
   "legend1": "Aucune donnée disponible",
-  "customUnitLabel": "du PIB",
-  "tooltipExtraInfoLabel": "Cliquez ici"
+  "tooltipExtraInfoLabel": "Cliquez ici",
+  "customUnitLabel": "du PIB"
 }

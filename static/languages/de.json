@@ -1,12 +1,12 @@
 {
   "title": "Investieren die Europäer genug in Forschung und Entwicklung?",
-  "subtitle": "Im Jahr 2024 beliefen sich die Ausgaben der EU für Forschung und Entwicklung auf 2,24 % des BIP – umgerechnet 403 Milliarden Euro. Damit bleibt die EU weit hinter ihrem langjährigen Ziel von 3 % zurück, das Innovation und Wettbewerbsfähigkeit stärken soll. Weltweit liegt die EU hinter führenden Ländern wie den USA und Südkorea zurück, vor allem aufgrund geringerer Investitionen des Privatsektors.",
+  "subtitle": "Im Jahr 2025 beliefen sich die Ausgaben der EU für Forschung und Entwicklung auf 2,23 % des BIP, was 422 Milliarden Euro entspricht. Trotz eines absoluten Anstiegs der Ausgaben gegenüber 408 Milliarden Euro im Jahr 2024 ging die Forschungsintensität leicht zurück und liegt weiterhin unter dem langjährigen EU-Ziel von 3 %. Weltweit hinkt die EU weiterhin hinter führenden Ländern wie den USA und Südkorea her, was vor allem auf geringere Investitionen in Forschung und Entwicklung im Unternehmenssektor zurückzuführen ist.",
   "textNoteDescription": "Notiz",
-  "textNote": "Eurostat ist das statistische Amt der Europäischen Union und verantwortlich für die Veröffentlichung qualitativ hochwertiger, europaweiter Statistiken und Indikatoren, die Vergleiche zwischen Ländern und Regionen ermöglichen.",
+  "textNote": "Die Bruttoinlandsausgaben für Forschung und Entwicklung (GERD) umfassen die F&E-Ausgaben von Unternehmen, Regierungen, Hochschulen und privaten gemeinnützigen Organisationen. Die Ausgaben werden als Prozentsatz des jeweiligen BIP angegeben, um Vergleiche zwischen Volkswirtschaften unterschiedlicher Größe zu ermöglichen. Die Zahlen für 2025 sind vorläufig und können sich noch ändern.",
   "textSourceDescription": "Quelle",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
   "legend1": "Keine Daten verfügbar",
-  "customUnitLabel": "BIP",
-  "tooltipExtraInfoLabel": "klicken Sie hier"
+  "tooltipExtraInfoLabel": "klicken Sie hier",
+  "customUnitLabel": "BIP"
 }

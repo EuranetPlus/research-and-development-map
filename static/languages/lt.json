@@ -1,12 +1,12 @@
 {
   "title": "Ar europiečiai pakankamai investuoja į mokslinius tyrimus ir technologinę plėtrą?",
-  "subtitle": "2024 m. ES išlaidos moksliniams tyrimams ir technologinei plėtrai sudarė 2,24 % BVP, t. y. 403 mlrd. eurų. Tai nesiekia ilgalaikio ES 3 % tikslo, skirto skatinti inovacijas ir konkurencingumą. Pasauliniu mastu ES atsilieka nuo tokių lyderių kaip JAV ir Pietų Korėja, daugiausia dėl mažesnių privačiojo sektoriaus investicijų.",
+  "subtitle": "2025 m. ES išlaidos MTEP sudarė 2,23 % BVP, t. y. 422 mlrd. EUR. Nepaisant absoliučių išlaidų padidėjimo nuo 408 mlrd. EUR 2024 m., MTEP intensyvumas šiek tiek sumažėjo ir išlieka mažesnis už ilgalaikį ES 3 % tikslą. Pasauliniu mastu ES ir toliau atsilieka nuo tokių lyderių kaip JAV ir Pietų Korėja, daugiausia dėl mažesnių investicijų į MTEP verslo sektoriuje.",
   "textNoteDescription": "Pastaba",
-  "textNote": "„Eurostat“ yra Europos Sąjungos statistikos tarnyba, atsakinga už aukštos kokybės visos Europos statistikos ir rodiklių, leidžiančių palyginti šalis ir regionus, skelbimą.",
+  "textNote": "Bendrosios vidaus išlaidos moksliniams tyrimams ir technologinei plėtrai (GERD) apima verslo įmonių, valdžios, aukštojo mokslo ir privačiojo ne pelno sektorių išlaidas moksliniams tyrimams ir technologinei plėtrai. Išlaidos išreiškiamos kiekvienos šalies BVP procentine dalimi, kad būtų galima palyginti skirtingo dydžio ekonomikas. 2025 m. duomenys yra preliminarūs ir gali būti peržiūrėti.",
   "textSourceDescription": "Šaltinis",
   "textSource": "Eurostatas (2026 m.)",
   "linkDataAccessDescription": "Prieiga prie duomenų",
   "legend1": "Nėra duomenų",
-  "customUnitLabel": "BVP",
-  "tooltipExtraInfoLabel": "Spustelėkite čia"
+  "tooltipExtraInfoLabel": "Spustelėkite čia",
+  "customUnitLabel": "BVP"
 }

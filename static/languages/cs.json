@@ -1,12 +1,12 @@
 {
   "title": "Investují Evropané dostatečně do výzkumu a vývoje?",
-  "subtitle": "V roce 2024 představovaly výdaje EU na výzkum a vývoj 2,24 % HDP, což odpovídá 403 miliardám eur. To je méně než dlouhodobý cíl EU ve výši 3 %, který má podpořit inovace a konkurenceschopnost. Celosvětově EU zaostává za lídry, jako jsou USA a Jižní Korea, a to především kvůli nižším investicím ze soukromého sektoru.",
+  "subtitle": "V roce 2025 představovaly výdaje EU na výzkum a vývoj 2,23 % HDP, což odpovídá 422 miliardám eur. Navzdory nárůstu absolutních výdajů ze 408 miliard eur v roce 2024 se intenzita výzkumu a vývoje mírně snížila a zůstává pod dlouhodobým cílem EU ve výši 3 %. Celosvětově EU nadále zaostává za lídry, jako jsou USA a Jižní Korea, což do značné míry odráží nižší investice do výzkumu a vývoje v podnikatelském sektoru.",
   "textNoteDescription": "Poznámka",
-  "textNote": "Eurostat je statistický úřad Evropské unie, který je zodpovědný za publikování vysoce kvalitních celoevropských statistik a ukazatelů, jež umožňují srovnání mezi zeměmi a regiony.",
+  "textNote": "Hrubé domácí výdaje na výzkum a vývoj (GERD) zahrnují výdaje na výzkum a vývoj v podnikovém, vládním, vysokoškolském a soukromém neziskovém sektoru. Výdaje jsou vyjádřeny jako procento HDP každé země, aby bylo možné srovnávat ekonomiky různých velikostí. Údaje za rok 2025 jsou předběžné a mohou být revidovány.",
   "textSourceDescription": "Zdroj",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Přístup k datům",
   "legend1": "Nejsou k dispozici žádná data",
-  "customUnitLabel": "HDP",
-  "tooltipExtraInfoLabel": "Klikněte zde"
+  "tooltipExtraInfoLabel": "Klikněte zde",
+  "customUnitLabel": "HDP"
 }

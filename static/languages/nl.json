@@ -1,12 +1,12 @@
 {
   "title": "Investeren Europeanen wel genoeg in onderzoek en ontwikkeling?",
-  "subtitle": "In 2024 bedroegen de R&D-uitgaven van de EU 2,24% van het bbp, oftewel 403 miljard euro. Dit blijft achter bij de al lang bestaande EU-doelstelling van 3%, die bedoeld is om innovatie en concurrentievermogen te stimuleren. Wereldwijd loopt de EU achter op koplopers zoals de VS en Zuid-Korea, voornamelijk als gevolg van lagere investeringen vanuit de particuliere sector.",
+  "subtitle": "In 2025 bedroegen de R&D-uitgaven van de EU 2,23% van het bbp, oftewel €422 miljard. Ondanks een stijging van de absolute uitgaven ten opzichte van €408 miljard in 2024, daalde de R&D-intensiteit licht en blijft deze onder de al lang bestaande EU-doelstelling van 3%. Wereldwijd blijft de EU achter bij koplopers zoals de VS en Zuid-Korea, wat grotendeels te wijten is aan lagere R&D-investeringen in de bedrijfssector.",
   "textNoteDescription": "Opmerking",
-  "textNote": "Eurostat is het statistisch bureau van de Europese Unie en is verantwoordelijk voor de publicatie van hoogwaardige, Europees brede statistieken en indicatoren die vergelijkingen tussen landen en regio's mogelijk maken.",
+  "textNote": "De bruto binnenlandse uitgaven aan onderzoek en ontwikkeling (GERD) omvatten de R&D-uitgaven van het bedrijfsleven, de overheid, het hoger onderwijs en de particuliere non-profitsector. De uitgaven worden uitgedrukt als een percentage van het bbp van elk land om vergelijkingen tussen economieën van verschillende omvang mogelijk te maken. De cijfers voor 2025 zijn voorlopig en kunnen nog worden herzien.",
   "textSourceDescription": "Bron",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Toegang tot de gegevens",
   "legend1": "Geen gegevens beschikbaar",
-  "customUnitLabel": "van het bbp",
-  "tooltipExtraInfoLabel": "Klik hier"
+  "tooltipExtraInfoLabel": "Klik hier",
+  "customUnitLabel": "van het bbp"
 }

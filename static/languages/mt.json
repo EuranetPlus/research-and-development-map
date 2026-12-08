@@ -1,12 +1,12 @@
 {
   "title": "L-Ewropej qed jinvestu biżżejjed fir-riċerka u l-iżvilupp?",
-  "subtitle": "Fl-2024, l-infiq tal-UE fuq ir-Riċerka u l-Iżvilupp kien jammonta għal 2.24% tal-PDG — ekwivalenti għal 403 biljun ewro. Dan ma laħaqx il-mira li ilha teżisti tal-UE ta’ 3%, li hija maħsuba biex tagħti spinta lill-innovazzjoni u l-kompetittività. Globalment, l-UE tinsab lura minn mexxejja bħall-Istati Uniti u l-Korea t’Isfel, primarjament minħabba investiment aktar baxx mis-settur privat.",
+  "subtitle": "Fl-2025, l-infiq tal-UE fuq ir-R&Ż kien jammonta għal 2.23% tal-PDG, ekwivalenti għal €422 biljun. Minkejja żieda fl-infiq assolut minn €408 biljun fl-2024, l-intensità tar-R&Ż naqset xi ftit u tibqa’ taħt il-mira li ilha teżisti tal-UE ta’ 3%. Globalment, l-UE tkompli lura minn mexxejja bħall-Istati Uniti u l-Korea t’Isfel, fil-parti l-kbira jirrifletti investiment aktar baxx fir-R&Ż fis-settur tan-negozju.",
   "textNoteDescription": "Nota",
-  "textNote": "L-Eurostat huwa l-uffiċċju statistiku tal-Unjoni Ewropea, responsabbli għall-pubblikazzjoni ta’ statistika u indikaturi ta’ kwalità għolja madwar l-Ewropa li jippermettu tqabbil bejn pajjiżi u reġjuni.",
+  "textNote": "L-infiq domestiku gross fuq ir-riċerka u l-iżvilupp (GERD) jinkludi l-infiq fuq ir-R&Ż fis-setturi tal-intrapriżi kummerċjali, tal-gvern, tal-edukazzjoni għolja u tas-setturi privati mingħajr skop ta' qligħ. L-infiq huwa espress bħala perċentwal tal-PDG ta' kull pajjiż biex ikun possibbli tqabbil bejn ekonomiji ta' daqsijiet differenti. Iċ-ċifri tal-2025 huma preliminari u soġġetti għal reviżjoni.",
   "textSourceDescription": "Sors",
   "textSource": "L-Eurostat (2026)",
   "linkDataAccessDescription": "Aċċessa d-dejta",
   "legend1": "L-ebda dejta disponibbli",
-  "customUnitLabel": "tal-PDG",
-  "tooltipExtraInfoLabel": "Ikklikkja hawn"
+  "tooltipExtraInfoLabel": "Ikklikkja hawn",
+  "customUnitLabel": "tal-PDG"
 }

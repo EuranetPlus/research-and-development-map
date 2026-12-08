@@ -1,12 +1,12 @@
 {
   "title": "Investoivatko eurooppalaiset tarpeeksi tutkimukseen ja kehitykseen?",
-  "subtitle": "Vuonna 2024 EU:n tutkimus- ja kehitysmenot olivat 2,24 prosenttia bruttokansantuotteesta – mikä vastaa 403 miljardia euroa. Tämä jää jälkeen EU:n pitkäaikaisesta 3 prosentin tavoitteesta, jonka tarkoituksena on edistää innovointia ja kilpailukykyä. Maailmanlaajuisesti EU on jäljessä johtavista maista, kuten Yhdysvalloista ja Etelä-Koreasta, pääasiassa yksityisen sektorin vähäisempien investointien vuoksi.",
+  "subtitle": "Vuonna 2025 EU:n tutkimus- ja kehitysmenot olivat 2,23 prosenttia bruttokansantuotteesta, mikä vastaa 422 miljardia euroa. Vaikka absoluuttiset menot kasvoivat 408 miljardista eurosta vuonna 2024, tutkimus- ja kehitysintensiteetti laski hieman ja on edelleen alle EU:n pitkäaikaisen 3 prosentin tavoitteen. Maailmanlaajuisesti EU on edelleen jäljessä johtavista maista, kuten Yhdysvalloista ja Etelä-Koreasta, mikä heijastaa suurelta osin yrityssektorin pienempiä tutkimus- ja kehitysinvestointeja.",
   "textNoteDescription": "Huomautus",
-  "textNote": "Eurostat on Euroopan unionin tilastovirasto, joka julkaisee korkealaatuisia Euroopan laajuisia tilastoja ja indikaattoreita, jotka mahdollistavat maiden ja alueiden välisen vertailun.",
+  "textNote": "Bruttomenot tutkimukseen ja kehitykseen (GERD) sisältävät tutkimus- ja kehitysmenot liike-elämässä, julkishallinnossa, korkeakoulutuksessa ja yksityisellä voittoa tavoittelemattomalla sektorilla. Menot ilmaistaan prosentteina kunkin maan bruttokansantuotteesta, jotta eri kokoisten talouksien vertailu olisi mahdollista. Vuoden 2025 luvut ovat alustavia ja voivat tarkistua.",
   "textSourceDescription": "Lähde",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Käytä tietoja",
   "legend1": "Ei tietoja saatavilla",
-  "customUnitLabel": "BKT:sta",
-  "tooltipExtraInfoLabel": "Klikkaa tästä"
+  "tooltipExtraInfoLabel": "Klikkaa tästä",
+  "customUnitLabel": "BKT:sta"
 }

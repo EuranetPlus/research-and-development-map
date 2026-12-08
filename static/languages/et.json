@@ -1,12 +1,12 @@
 {
   "title": "Kas eurooplased investeerivad piisavalt teadus- ja arendustegevusse?",
-  "subtitle": "2024. aastal moodustasid ELi teadus- ja arendustegevuse kulutused 2,24% SKPst – see on 403 miljardit eurot. See jääb alla ELi pikaajalisele 3% eesmärgile, mille eesmärk on edendada innovatsiooni ja konkurentsivõimet. Globaalselt jääb EL maha sellistest liidritest nagu USA ja Lõuna-Korea, peamiselt erasektori väiksemate investeeringute tõttu.",
+  "subtitle": "2025. aastal moodustasid ELi teadus- ja arendustegevuse kulutused 2,23% SKPst, mis võrdub 422 miljardi euroga. Vaatamata absoluutkulutuste suurenemisele 408 miljardilt eurolt 2024. aastal, langes teadus- ja arendustegevuse intensiivsus veidi ja jääb alla ELi pikaajalise eesmärgi 3%. Globaalselt jääb EL jätkuvalt maha sellistest liidritest nagu USA ja Lõuna-Korea, mis peegeldab suuresti väiksemaid investeeringuid teadus- ja arendustegevusse ettevõtlussektoris.",
   "textNoteDescription": "Märkus",
-  "textNote": "Eurostat on Euroopa Liidu statistikaamet, mis avaldab kvaliteetset üleeuroopalist statistikat ja näitajaid, mis võimaldavad riikide ja piirkondade vahelist võrdlust.",
+  "textNote": "Sisemajanduse kogukulutused teadus- ja arendustegevusele (GERD) hõlmavad teadus- ja arendustegevuse kulutusi ettevõtetes, valitsuses, kõrgharidussektoris ja erasektori mittetulundussektoris. Kulud on väljendatud protsendina iga riigi SKPst, et võimaldada võrdlusi erineva suurusega majanduste vahel. 2025. aasta arvud on esialgsed ja võivad muutuda.",
   "textSourceDescription": "Allikas",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Juurdepääs andmetele",
   "legend1": "Andmed pole saadaval",
-  "customUnitLabel": "SKP-st",
-  "tooltipExtraInfoLabel": "Kliki siia"
+  "tooltipExtraInfoLabel": "Kliki siia",
+  "customUnitLabel": "SKP-st"
 }

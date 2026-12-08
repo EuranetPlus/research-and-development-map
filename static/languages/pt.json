@@ -1,12 +1,12 @@
 {
   "title": "Será que os europeus estão a investir o suficiente em investigação e desenvolvimento?",
-  "subtitle": "Em 2024, o investimento em P&D na UE representou 2,24% do PIB — o equivalente a 403 mil milhões de euros. Este valor fica aquém da meta de longa data da UE de 3%, que visa impulsionar a inovação e a competitividade. A nível global, a UE está atrás de líderes como os EUA e a Coreia do Sul, principalmente devido ao menor investimento do setor privado.",
+  "subtitle": "Em 2025, o investimento em P&D na UE representou 2,23% do PIB, o equivalente a 422 mil milhões de euros. Apesar de um aumento no investimento absoluto, que passou de 408 mil milhões de euros em 2024, a intensidade do investimento em P&D diminuiu ligeiramente e permanece abaixo da meta de longa data da UE, de 3%. A nível global, a UE continua a ficar atrás de líderes como os EUA e a Coreia do Sul, o que reflete, em grande parte, o menor investimento em P&D no setor empresarial.",
   "textNoteDescription": "Observação",
-  "textNote": "O Eurostat é o serviço de estatística da União Europeia, responsável pela publicação de estatísticas e indicadores de alta qualidade a nível europeu, que permitem comparações entre países e regiões.",
+  "textNote": "O gasto bruto interno em pesquisa e desenvolvimento (GERD, na sigla em inglês) inclui os gastos em P&D em empresas, governo, ensino superior e organizações privadas sem fins lucrativos. O gasto é expresso como uma porcentagem do PIB de cada país para permitir comparações entre economias de diferentes tamanhos. Os números de 2025 são preliminares e sujeitos a revisão.",
   "textSourceDescription": "Fonte",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Acesse os dados",
   "legend1": "Não há dados disponíveis.",
-  "customUnitLabel": "do PIB",
-  "tooltipExtraInfoLabel": "Clique aqui"
+  "tooltipExtraInfoLabel": "Clique aqui",
+  "customUnitLabel": "do PIB"
 }

@@ -1,12 +1,12 @@
 {
   "title": "Czy Europejczycy inwestują wystarczająco w badania i rozwój?",
-  "subtitle": "W 2024 roku wydatki UE na badania i rozwój stanowiły 2,24% PKB – równowartość 403 miliardów euro. Jest to wartość niższa od długofalowego celu UE wynoszącego 3%, który ma na celu zwiększenie innowacyjności i konkurencyjności. W ujęciu globalnym UE pozostaje w tyle za liderami, takimi jak Stany Zjednoczone i Korea Południowa, głównie z powodu niższych inwestycji sektora prywatnego.",
+  "subtitle": "W 2025 roku wydatki UE na badania i rozwój stanowiły 2,23% PKB, co odpowiadało kwocie 422 mld euro. Pomimo wzrostu wydatków bezwzględnych z 408 mld euro w 2024 roku, intensywność badań i rozwoju nieznacznie spadła i utrzymuje się poniżej długoterminowego celu UE wynoszącego 3%. W ujęciu globalnym UE nadal pozostaje w tyle za liderami, takimi jak Stany Zjednoczone i Korea Południowa, co w dużej mierze odzwierciedla niższe inwestycje w badania i rozwój w sektorze przedsiębiorstw.",
   "textNoteDescription": "Notatka",
-  "textNote": "Eurostat to urząd statystyczny Unii Europejskiej odpowiedzialny za publikację wysokiej jakości statystyk i wskaźników obejmujących całą Europę, które umożliwiają porównywanie krajów i regionów.",
+  "textNote": "Krajowe wydatki brutto na badania i rozwój (GERD) obejmują wydatki na badania i rozwój w sektorze przedsiębiorstw, administracji publicznej, szkolnictwa wyższego oraz prywatnych organizacjach non-profit. Wydatki wyrażone są jako procent PKB każdego kraju, aby umożliwić porównania między gospodarkami o różnej wielkości. Dane z 2025 roku mają charakter wstępny i mogą ulec zmianie.",
   "textSourceDescription": "Źródło",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Dostęp do danych",
   "legend1": "Brak dostępnych danych",
-  "customUnitLabel": "PKB",
-  "tooltipExtraInfoLabel": "Kliknij tutaj"
+  "tooltipExtraInfoLabel": "Kliknij tutaj",
+  "customUnitLabel": "PKB"
 }
